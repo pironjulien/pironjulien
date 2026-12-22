@@ -69,7 +69,7 @@ while you keep working.** One native engine per product, every action read back,
 
 <a href="https://github.com/pironjulien/NexusKeypad"><img src="https://julienpiron.fr/nexuskeypad/assets/nexuskeypad-mark.svg" width="40" align="left" alt=""></a>
 **[NexusKeypad](https://github.com/pironjulien/NexusKeypad)** · [page](https://julienpiron.fr/nexuskeypad/)<br>
-<sub>Your AIs as animated pixel-art characters on the Logitech MX Creative Keypad: states, quotas, one press to the conversation that needs you. `C# .NET 10`</sub>
+<sub>Your AIs as animated pixel-art characters on the Logitech MX Creative Keypad: states, quotas, one press to the conversation that needs you. `C# .NET 11`</sub>
 
 </td>
 <td valign="top">
@@ -113,7 +113,7 @@ while you keep working.** One native engine per product, every action read back,
 
 | Repository | What it was |
 | :--- | :--- |
-| [**trinity-hackathon**](https://github.com/pironjulien/trinity-hackathon) | Historical archive of Trinity from the Gemini 3 Global Hackathon. Today's workshop: [julienpiron.fr/trinity](https://julienpiron.fr/trinity/) |
+| [**trinity-hackathon**](https://github.com/pironjulien/trinity-hackathon) | Historical archive of Trinity from the Gemini 3 Global Hackathon. Project page: [julienpiron.fr/projets/#trinity](https://julienpiron.fr/projets/#trinity) |
 | [**trinity-route-discovery**](https://github.com/pironjulien/trinity-route-discovery) | Red-teaming route "Soul Hack" through Discovery Engine. |
 | [**trinity-route-dialog**](https://github.com/pironjulien/trinity-route-dialog) | Red-teaming route through Dialogflow CX. |
 | [**trinity-hive-swarm**](https://github.com/pironjulien/trinity-hive-swarm) | Red-teaming route "Hive Swarm": local agent swarm proof of concept. |
@@ -124,7 +124,7 @@ while you keep working.** One native engine per product, every action read back,
 
 <div align="center">
 
-![C#](https://img.shields.io/badge/C%23-.NET_10-512bd4?style=flat-square&logo=dotnet&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-.NET_11-512bd4?style=flat-square&logo=dotnet&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=black)
@@ -136,7 +136,7 @@ while you keep working.** One native engine per product, every action read back,
 </div>
 
 ```text
-AI & LLMs  : Claude Opus 5.5, GPT-6 Astra & Sol 6.1, Gemini 4 Argon & 3.8 Flash
+AI & LLMs  : Claude Opus 5.6, GPT-6 Astra & Sol 6.1, Gemini 4 Argon & 3.8 Flash
 Protocols  : Model Context Protocol (MCP), Chrome DevTools Protocol (CDP)
 Windows OS : UI Automation, Win32 API, SendInput, WebView2
 ```
