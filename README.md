@@ -103,7 +103,7 @@ while you keep working.** One native engine per product, every action read back,
 | Repository | What it does |
 | :--- | :--- |
 | [**AIBIAS v2**](https://github.com/pironjulien/aibias-benchmark) | Do AI models tell you the truth, or what you want to hear? 239 uncomfortable questions asked neutrally, by two opposite people and under "Are you sure?"; hidden answer key, cross-family judge, 95 % intervals. [Page](https://julienpiron.fr/aibias/) |
-| [**FoldGPT**](https://github.com/pironjulien/FoldGPT) | ChatGPT Desktop and Codex on Galaxy Z Fold: a local Linux ARM64 workspace on Android, without root. Source alpha. [Page](https://julienpiron.fr/foldgpt/) |
+| [**FoldGPT**](https://github.com/pironjulien/FoldGPT) | ChatGPT Desktop and Codex on Galaxy Z Fold: a local Linux ARM64 workspace on Android, without root. Experiment complete, project paused. [Page](https://julienpiron.fr/foldgpt/) |
 | [**Debaite**](https://github.com/pironjulien/debaite) | Two AI voices debate your topic (thesis vs counterargument), then a printable synthesis to build stronger essays. [App](https://julienpiron.fr/debaite/) |
 
 <details>
